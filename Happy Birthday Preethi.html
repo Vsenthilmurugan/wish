@@ -1,0 +1,1713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Happy Birthday Preethi ❤️</title>
+  <meta name="description" content="A little birthday surprise crafted with extra thought just for Preethi! 🌷🎂" />
+  
+  <!-- Open Graph / WhatsApp Link Preview Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Happy Birthday Preethi ❤️" />
+  <meta property="og:description" content="Hey Preethi! 🌷 There's a tiny birthday challenge and a special wish waiting for you inside..." />
+  <meta property="og:image" content="https://placehold.co/1200x630/FFE4EC/C95B76?text=Happy+Birthday+Preethi+%F0%9F%8E%82%E2%9D%A4%EF%B8%8F" />
+  
+  <!-- Inline SVG Data-URI Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23FFE4EC'/%3E%3Cpath d='M16 36h32v14a4 4 0 0 1-4 4H20a4 4 0 0 1-4-4V36z' fill='%23F7A8B8'/%3E%3Cpath d='M16 36h32v6c-4 3-8 0-12 0s-8 3-12 0-8 0-8 0v-6z' fill='%23FFF9F5'/%3E%3Crect x='30' y='20' width='4' height='16' rx='2' fill='%23E06D88'/%3E%3Cpath d='M32 10c3 4 4 7 0 10-4-3-3-6 0-10z' fill='%23FFB703'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            pastelPink: '#FFE4EC',
+            blush: '#FADADD',
+            cream: '#FFF9F5',
+            lavender: '#EFE7FA',
+            roseAccent: '#E06D88',
+            roseDeep: '#C95B76',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg-gradient: linear-gradient(145deg, #FFF9F5 0%, #FFE4EC 48%, #EFE7FA 100%);
+      --card-bg: rgba(255, 255, 255, 0.72);
+      --card-border: rgba(255, 255, 255, 0.85);
+      --rose-primary: #E06D88;
+      --rose-deep: #C95B76;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      min-height: 100dvh;
+      overflow-x: hidden;
+      background: var(--bg-gradient);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: #4A3540;
+    }
+
+    /* Ambient Glowing Orbs */
+    .ambient-orb {
+      position: fixed;
+      border-radius: 9999px;
+      filter: blur(55px);
+      z-index: 0 !important;
+      pointer-events: none !important;
+      opacity: 0.65;
+      animation: floatOrb 12s ease-in-out infinite alternate;
+    }
+
+    @keyframes floatOrb {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(18px, -22px) scale(1.08); }
+    }
+
+    /* Glassmorphism Card */
+    .glass-card {
+      position: relative;
+      z-index: 10;
+      pointer-events: auto !important;
+      background: var(--card-bg);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1.5px solid var(--card-border);
+      box-shadow:
+        0 20px 45px -12px rgba(201, 91, 118, 0.16),
+        0 4px 16px -2px rgba(224, 109, 136, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+      border-radius: 28px;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.45s ease;
+    }
+
+    /* Screen Transitions & Strict Hit-Testing Isolation */
+    .screen-section {
+      display: none !important;
+      visibility: hidden;
+      pointer-events: none !important;
+      opacity: 0;
+      transform: translateY(14px) scale(0.985);
+      transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1), transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .screen-section.active {
+      display: flex !important;
+      visibility: visible;
+      pointer-events: auto !important;
+    }
+
+    .screen-section.visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    /* Guarantee All Interactive Controls Receive Clicks/Taps */
+    button, .btn-glow, .option-btn {
+      position: relative;
+      z-index: 15;
+      pointer-events: auto !important;
+      touch-action: manipulation;
+    }
+
+    /* Glowing Primary Button */
+    .btn-glow {
+      background: linear-gradient(135deg, #E87A94 0%, #C95B76 100%);
+      color: #FFFFFF;
+      box-shadow: 0 10px 25px -5px rgba(201, 91, 118, 0.45), 0 0 0 0 rgba(224, 109, 136, 0.45);
+      transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease;
+      animation: softPulse 2.8s infinite;
+    }
+
+    .btn-glow:hover {
+      transform: translateY(-2px) scale(1.02);
+      box-shadow: 0 14px 30px -4px rgba(201, 91, 118, 0.55);
+    }
+
+    .btn-glow:active {
+      transform: scale(0.96);
+    }
+
+    @keyframes softPulse {
+      0%, 100% {
+        box-shadow: 0 10px 25px -5px rgba(201, 91, 118, 0.45), 0 0 0 0 rgba(224, 109, 136, 0.38);
+      }
+      50% {
+        box-shadow: 0 12px 28px -4px rgba(201, 91, 118, 0.52), 0 0 0 10px rgba(224, 109, 136, 0);
+      }
+    }
+
+    /* Quiz Option Cards */
+    .option-btn {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid rgba(224, 109, 136, 0.22);
+      border-radius: 18px;
+      transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+      box-shadow: 0 4px 12px rgba(201, 91, 118, 0.05);
+    }
+
+    .option-btn:hover:not(:disabled) {
+      border-color: #E06D88;
+      background: #FFF9F5;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(201, 91, 118, 0.14);
+    }
+
+    .option-btn:active:not(:disabled) {
+      transform: scale(0.98);
+    }
+
+    .option-btn.selected {
+      background: linear-gradient(135deg, #FFE4EC 0%, #FADADD 100%);
+      border-color: #C95B76;
+      box-shadow: 0 0 0 3px rgba(224, 109, 136, 0.22), 0 10px 22px rgba(201, 91, 118, 0.18);
+      transform: scale(1.015);
+    }
+
+    /* Reaction Toast Pill */
+    .reaction-pill {
+      opacity: 0;
+      transform: translateY(8px) scale(0.92);
+      transition: all 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .reaction-pill.show {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    /* ==========================================================
+       CAKE & LITTLE GIRL BLOWING CANDLE CHOREOGRAPHY
+       ========================================================== */
+    .stage-container {
+      position: relative;
+      width: 100%;
+      max-width: 340px;
+      height: 235px;
+      margin: 0 auto;
+      overflow: visible;
+    }
+
+    /* Cake Entrance */
+    .cake-entrance {
+      animation: cakePopIn 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes cakePopIn {
+      0% { opacity: 0; transform: translateY(24px) scale(0.9); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* Candle Flame Flicker */
+    .candle-flame-group {
+      transform-origin: 222px 76px;
+      animation: flameFlicker 1.6s ease-in-out infinite alternate;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+
+    .candle-halo {
+      transform-origin: 222px 66px;
+      animation: haloPulse 2s ease-in-out infinite alternate;
+      transition: opacity 0.3s ease;
+    }
+
+    @keyframes flameFlicker {
+      0%   { transform: rotate(-2.5deg) scale(1, 1); }
+      33%  { transform: rotate(2deg) scale(0.97, 1.04); }
+      66%  { transform: rotate(-1.5deg) scale(1.02, 0.98); }
+      100% { transform: rotate(2.5deg) scale(0.98, 1.03); }
+    }
+
+    @keyframes haloPulse {
+      0% { opacity: 0.55; transform: scale(0.95); }
+      100% { opacity: 0.85; transform: scale(1.08); }
+    }
+
+    /* Flame blowing sideways before going out */
+    .candle-flame-group.blowing {
+      animation: flameBlowBend 0.45s ease-in-out forwards;
+    }
+
+    @keyframes flameBlowBend {
+      0%   { transform: rotate(0deg) scale(1, 1); }
+      35%  { transform: rotate(28deg) scale(1.15, 0.82); }
+      70%  { transform: rotate(42deg) scale(0.7, 0.55); opacity: 0.7; }
+      100% { transform: rotate(50deg) scale(0.1, 0.1); opacity: 0; }
+    }
+
+    .candle-flame-group.extinguished,
+    .candle-halo.extinguished {
+      opacity: 0 !important;
+      animation: none !important;
+      pointer-events: none;
+    }
+
+    /* Rising Smoke Curl after Extinguish */
+    .candle-smoke {
+      opacity: 0;
+      transform-origin: 222px 76px;
+    }
+
+    .candle-smoke.rising {
+      animation: smokeRise 2.4s ease-out forwards;
+    }
+
+    @keyframes smokeRise {
+      0%   { opacity: 0; transform: translateY(0) scale(0.6); }
+      25%  { opacity: 0.75; transform: translateY(-8px) translateX(3px) scale(0.9); }
+      65%  { opacity: 0.45; transform: translateY(-22px) translateX(-4px) scale(1.15); }
+      100% { opacity: 0; transform: translateY(-38px) translateX(5px) scale(1.35); }
+    }
+
+    /* Little Girl Character Motion */
+    .girl-character {
+      opacity: 0;
+      transform: translateX(-85px) translateY(6px);
+      transition: transform 1.05s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.6s ease;
+    }
+
+    .girl-character.arrived {
+      opacity: 1;
+      transform: translateX(0px) translateY(0px);
+    }
+
+    .girl-character.walking {
+      animation: cuteWalkBob 0.32s ease-in-out 3;
+    }
+
+    @keyframes cuteWalkBob {
+      0%, 100% { margin-top: 0px; }
+      50% { margin-top: -5px; }
+    }
+
+    /* Girl Head & Lean Posture */
+    .girl-upper-body {
+      transform-origin: 86px 175px;
+      transition: transform 0.55s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .girl-character.inhaling .girl-upper-body {
+      transform: rotate(-3.5deg) translateY(-2px) scale(1.015);
+    }
+
+    .girl-character.blowing .girl-upper-body {
+      transform: rotate(8.5deg) translateX(5px);
+    }
+
+    .girl-character.cheering .girl-upper-body {
+      animation: happyBounce 0.55s ease-in-out 2;
+    }
+
+    @keyframes happyBounce {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-6px) rotate(-1.5deg); }
+    }
+
+    /* Puffing Rosy Cheeks */
+    .girl-cheek-left {
+      transform-origin: 70px 104px;
+      transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1), fill 0.3s ease;
+    }
+    .girl-cheek-right {
+      transform-origin: 102px 104px;
+      transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1), fill 0.3s ease;
+    }
+
+    .girl-character.inhaling .girl-cheek-left,
+    .girl-character.inhaling .girl-cheek-right {
+      transform: scale(1.48);
+      fill: #FF7B9C;
+    }
+
+    .girl-character.blowing .girl-cheek-left,
+    .girl-character.blowing .girl-cheek-right {
+      transform: scale(1.22);
+      fill: #FF8DA8;
+    }
+
+    /* Airflow Streaks */
+    .wind-stream {
+      opacity: 0;
+      stroke-dasharray: 48;
+      stroke-dashoffset: 48;
+    }
+
+    .wind-stream.active {
+      animation: blowAirFlow 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes blowAirFlow {
+      0% {
+        opacity: 0;
+        stroke-dashoffset: 48;
+        transform: translateX(0);
+      }
+      30% {
+        opacity: 0.95;
+      }
+      80% {
+        opacity: 0.75;
+        stroke-dashoffset: 0;
+        transform: translateX(18px);
+      }
+      100% {
+        opacity: 0;
+        stroke-dashoffset: -12;
+        transform: translateX(26px);
+      }
+    }
+
+    /* Scene Magical Flash Glow */
+    .magical-flash {
+      position: fixed;
+      inset: 0;
+      pointer-events: none !important;
+      background: radial-gradient(circle at 50% 42%, rgba(255, 244, 214, 0.85) 0%, rgba(255, 214, 231, 0.45) 45%, transparent 75%);
+      opacity: 0;
+      z-index: 5;
+      transition: opacity 0.5s ease;
+    }
+
+    .magical-flash.active {
+      animation: sparkleGlowBurst 1.3s ease-out forwards;
+    }
+
+    @keyframes sparkleGlowBurst {
+      0% { opacity: 0; transform: scale(0.85); }
+      30% { opacity: 1; transform: scale(1.05); }
+      100% { opacity: 0; transform: scale(1.15); }
+    }
+
+    /* Final Message Staggered Fade */
+    .fade-up-item {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .fade-up-item.revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Curiosity-Inducing Secret Note Pill Button */
+    @keyframes curiosityPulse {
+      0%, 100% {
+        transform: translateY(0) scale(1);
+        box-shadow: 0 6px 18px -4px rgba(201, 91, 118, 0.25), 0 0 0 0 rgba(224, 109, 136, 0.35);
+      }
+      50% {
+        transform: translateY(-2px) scale(1.03);
+        box-shadow: 0 10px 22px -4px rgba(201, 91, 118, 0.35), 0 0 0 7px rgba(224, 109, 136, 0);
+      }
+    }
+
+    @keyframes shimmerSweep {
+      0% { transform: translateX(-120%) skewX(-20deg); }
+      60%, 100% { transform: translateX(220%) skewX(-20deg); }
+    }
+
+    .curiosity-pill-btn {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #FFF5F8 0%, #FFE4EC 100%);
+      border: 1.5px solid rgba(201, 91, 118, 0.38);
+      color: #C95B76;
+      animation: curiosityPulse 2.6s ease-in-out infinite;
+      transition: transform 0.2s ease, background 0.25s ease, border-color 0.25s ease;
+    }
+
+    .curiosity-pill-btn::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 45%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.75), transparent);
+      animation: shimmerSweep 3.2s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    .curiosity-pill-btn:hover {
+      background: linear-gradient(135deg, #FFE8F0 0%, #FADADD 100%);
+      border-color: #C95B76;
+    }
+
+    .curiosity-pill-btn:active {
+      transform: scale(0.96);
+    }
+
+    /* Secret Note Modal */
+    .secret-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      background: rgba(61, 38, 49, 0.28);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      opacity: 0;
+      transition: opacity 0.32s ease;
+    }
+
+    .secret-modal-backdrop.open {
+      display: flex;
+    }
+
+    .secret-modal-backdrop.visible {
+      opacity: 1;
+    }
+
+    .secret-modal-card {
+      transform: translateY(14px) scale(0.95);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .secret-modal-backdrop.visible .secret-modal-card {
+      transform: translateY(0) scale(1);
+    }
+
+    /* Accessibility: Respect Reduced Motion */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.15ms !important;
+      }
+      .ambient-orb { display: none; }
+    }
+  </style>
+</head>
+<body class="relative min-h-[100dvh] flex flex-col justify-between items-center selection:bg-pastelPink selection:text-roseDeep">
+
+  <!-- Soft Ambient Orbs -->
+  <div class="ambient-orb w-72 h-72 bg-[#FFD1DF] -top-16 -left-16"></div>
+  <div class="ambient-orb w-80 h-80 bg-[#E6D7FA] top-1/3 -right-20" style="animation-delay: -4s;"></div>
+  <div class="ambient-orb w-64 h-64 bg-[#FFE8D6] bottom-0 left-10" style="animation-delay: -8s;"></div>
+
+  <!-- Full-Screen Ambient & Celebration Particle Canvas -->
+  <canvas id="particleCanvas" class="fixed inset-0 w-full h-full pointer-events-none" style="z-index: 1; pointer-events: none !important;"></canvas>
+
+  <!-- Magical Glow Flash Overlay -->
+  <div id="magicalFlash" class="magical-flash"></div>
+
+  <!-- Top Navigation / Audio Control Header -->
+  <header class="relative w-full max-w-md px-5 pt-4 pb-1 flex items-center justify-between" style="z-index: 50; pointer-events: auto;">
+    <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/60 backdrop-blur-md border border-white/80 shadow-sm pointer-events-none">
+      <span class="text-xs font-semibold tracking-wide text-roseDeep/90">Dec 21 ✨</span>
+    </div>
+
+    <button
+      id="audioToggleBtn"
+      type="button"
+      aria-label="Toggle birthday melody"
+      style="z-index: 50; pointer-events: auto;"
+      class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-white/75 hover:bg-white backdrop-blur-md border border-white/90 shadow-sm text-xs font-semibold text-[#5C3D4B] transition active:scale-95 cursor-pointer"
+    >
+      <span id="audioIcon" class="text-sm">🔇</span>
+      <span id="audioLabel">Sound Off</span>
+    </button>
+  </header>
+
+  <!-- Main Interactive Viewport -->
+  <main class="relative w-full max-w-md flex-1 flex flex-col justify-center px-4 py-3" style="z-index: 10; pointer-events: auto;">
+
+    <!-- ==========================================
+         SCREEN 1: OPENING CURIOSITY SCREEN
+         ========================================== -->
+    <section id="screenOpening" class="screen-section active visible flex-col items-center text-center">
+      <div class="glass-card w-full px-6 py-9 sm:px-8 sm:py-10 relative overflow-hidden">
+        <!-- Decorative Top Corner Sparkle -->
+        <div class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-gradient-to-br from-pastelPink to-lavender border border-white shadow-sm mb-5">
+          <span class="text-2xl" role="img" aria-label="Tulip">🌷</span>
+        </div>
+
+        <h1 class="font-serif text-3xl sm:text-4xl font-bold text-[#3D2631] tracking-tight mb-3">
+          Hey Preethi! 🌷
+        </h1>
+
+        <p class="text-base sm:text-lg font-medium text-roseDeep mb-4">
+          A little something for your special day...
+        </p>
+
+        <div class="w-12 h-0.5 bg-gradient-to-r from-transparent via-roseAccent/50 to-transparent mx-auto mb-5"></div>
+
+        <p class="text-sm sm:text-base leading-relaxed text-[#5D4350] mb-8 px-1">
+          Before your birthday surprise, I have a tiny challenge for you. Ready? 😊
+        </p>
+
+        <button
+          id="startBtn"
+          type="button"
+          class="btn-glow w-full sm:w-auto min-w-[210px] py-3.5 px-8 rounded-full font-semibold text-base tracking-wide inline-flex items-center justify-center gap-2 cursor-pointer"
+        >
+          <span>Let's Go ✨</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SCREEN 2: INTERACTIVE 3-QUESTION QUIZ
+         ========================================== -->
+    <section id="screenQuiz" class="screen-section flex-col items-center">
+      <div class="glass-card w-full px-5 py-7 sm:px-7 sm:py-8">
+        <!-- Progress Header -->
+        <div class="flex items-center justify-between mb-2.5">
+          <span class="text-xs font-semibold uppercase tracking-wider text-roseDeep/80">Tiny Challenge</span>
+          <span id="progressText" class="text-xs font-bold text-roseDeep bg-pastelPink/80 px-2.5 py-1 rounded-full">
+            1 of 3
+          </span>
+        </div>
+
+        <!-- Smooth Progress Bar -->
+        <div class="w-full h-2 bg-white/80 rounded-full overflow-hidden mb-6 border border-roseAccent/15">
+          <div
+            id="progressBar"
+            class="h-full bg-gradient-to-r from-[#F497B0] to-[#C95B76] rounded-full transition-all duration-500 ease-out"
+            style="width: 33.33%;"
+          ></div>
+        </div>
+
+        <!-- Question Container (Animated on Switch) -->
+        <div id="questionContainer" class="transition-all duration-300">
+          <h2 id="questionTitle" class="font-serif text-xl sm:text-2xl font-bold text-[#3D2631] leading-snug mb-5">
+            If you get a completely free day, how would you spend it?
+          </h2>
+
+          <div id="optionsList" class="flex flex-col gap-3">
+            <!-- Options injected cleanly via JS -->
+          </div>
+        </div>
+
+        <!-- Playful Reaction Feedback Area -->
+        <div class="min-h-[44px] mt-5 flex items-center justify-center">
+          <div
+            id="reactionPill"
+            class="reaction-pill inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/90 border border-roseAccent/30 shadow-sm text-xs sm:text-sm font-semibold text-roseDeep"
+          >
+            <span id="reactionText">Haha, interesting choice! 😂</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SCREEN 3: CAKE REVEAL & BLOWING ANIMATION
+         ========================================== -->
+    <section id="screenCake" class="screen-section flex-col items-center text-center">
+      <div class="glass-card w-full px-5 py-7 sm:px-7 sm:py-8">
+        <!-- Top Transition Copy -->
+        <div id="cakeIntroText" class="transition-opacity duration-500">
+          <p class="text-sm sm:text-base font-semibold text-roseDeep mb-1">
+            Okay, that's it for the questions! 😄
+          </p>
+          <p class="text-xs sm:text-sm text-[#6B4E5D] mb-3">
+            But wait... there's one more little surprise.
+          </p>
+        </div>
+
+        <!-- Custom Illustrated SVG Stage: Little Girl + Birthday Cake -->
+        <div class="stage-container my-1 select-none" aria-label="Birthday cake with a glowing candle">
+          <svg id="birthdayStageSvg" viewBox="0 0 340 245" class="w-full h-full overflow-visible">
+            <defs>
+              <!-- Soft Radial Candle Glow -->
+              <radialGradient id="flameGlowGrad" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#FFE082" stop-opacity="0.95" />
+                <stop offset="45%" stop-color="#FFB74D" stop-opacity="0.4" />
+                <stop offset="100%" stop-color="#FFE4EC" stop-opacity="0" />
+              </radialGradient>
+
+              <!-- Cake Tier Gradients -->
+              <linearGradient id="cakeBottomGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#F9B8C9" />
+                <stop offset="50%" stop-color="#FFC8D6" />
+                <stop offset="100%" stop-color="#F29CB3" />
+              </linearGradient>
+
+              <linearGradient id="cakeTopGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#FFE4EC" />
+                <stop offset="50%" stop-color="#FFF2F6" />
+                <stop offset="100%" stop-color="#FAD0DC" />
+              </linearGradient>
+
+              <linearGradient id="dressGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#FF9EB7" />
+                <stop offset="100%" stop-color="#E56B8B" />
+              </linearGradient>
+
+              <linearGradient id="hairGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#4A323B" />
+                <stop offset="100%" stop-color="#2D1D23" />
+              </linearGradient>
+            </defs>
+
+            <!-- Soft Ground Shadow -->
+            <ellipse cx="222" cy="222" rx="76" ry="10" fill="rgba(185, 95, 120, 0.16)" />
+
+            <!-- ==========================================
+                 BIRTHDAY CAKE GROUP (Centered around x=222)
+                 ========================================== -->
+            <g id="cakeGroup" class="cake-entrance">
+              <!-- Cake Stand -->
+              <path d="M196 208 L248 208 L255 220 L189 220 Z" fill="#FFF9F5" stroke="#E8B4C3" stroke-width="1.5" />
+              <ellipse cx="222" cy="206" rx="72" ry="9" fill="#FFFFFF" stroke="#E8B4C3" stroke-width="1.5" />
+
+              <!-- Bottom Tier -->
+              <rect x="164" y="162" width="116" height="44" rx="10" fill="url(#cakeBottomGrad)" />
+              <!-- Bottom Tier Cream Drips -->
+              <path d="M164 166 C164 160, 280 160, 280 166 L280 176 C274 182, 268 173, 262 178 C256 184, 249 172, 242 179 C235 185, 228 173, 222 179 C216 185, 209 173, 202 179 C195 184, 188 173, 182 178 C176 183, 170 174, 164 177 Z" fill="#FFF9F5" />
+              <!-- Pastel Pearl Border on Base -->
+              <g fill="#FFF9F5" opacity="0.95">
+                <circle cx="171" cy="203" r="3.5" /><circle cx="181" cy="204" r="3.5" />
+                <circle cx="191" cy="205" r="3.5" /><circle cx="201" cy="205" r="3.5" />
+                <circle cx="211" cy="205" r="3.5" /><circle cx="222" cy="205" r="3.5" />
+                <circle cx="233" cy="205" r="3.5" /><circle cx="243" cy="205" r="3.5" />
+                <circle cx="253" cy="205" r="3.5" /><circle cx="263" cy="204" r="3.5" />
+                <circle cx="273" cy="203" r="3.5" />
+              </g>
+
+              <!-- Top Tier -->
+              <rect x="180" y="122" width="84" height="40" rx="9" fill="url(#cakeTopGrad)" />
+              <!-- Top Frosting Wave -->
+              <path d="M180 126 C180 119, 264 119, 264 126 L264 134 C258 140, 252 132, 246 137 C240 142, 234 132, 228 137 C222 142, 216 132, 210 137 C204 142, 198 132, 192 137 C186 141, 183 134, 180 135 Z" fill="#FFFFFF" />
+
+              <!-- Cute Decorative Berries / Roses on Top Tier -->
+              <circle cx="194" cy="121" r="5" fill="#E06D88" />
+              <circle cx="193" cy="119.5" r="1.5" fill="#FFC8D6" />
+              <circle cx="250" cy="121" r="5" fill="#E06D88" />
+              <circle cx="249" cy="119.5" r="1.5" fill="#FFC8D6" />
+
+              <!-- Gold Sprinkles -->
+              <g stroke="#E6B86A" stroke-width="2" stroke-linecap="round">
+                <line x1="186" y1="186" x2="191" y2="189" />
+                <line x1="215" y1="191" x2="221" y2="188" />
+                <line x1="248" y1="187" x2="253" y2="191" />
+                <line x1="202" y1="149" x2="207" y2="152" />
+                <line x1="236" y1="150" x2="241" y2="147" />
+              </g>
+
+              <!-- Tall Striped Birthday Candle -->
+              <rect x="218" y="84" width="8" height="36" rx="3" fill="#FFF9F5" stroke="#E06D88" stroke-width="1.2" />
+              <path d="M218.5 92 L225.5 89 M218.5 101 L225.5 98 M218.5 110 L225.5 107" stroke="#E06D88" stroke-width="2.2" />
+              <!-- Candle Wick -->
+              <line x1="222" y1="84" x2="222" y2="78" stroke="#4A323B" stroke-width="2" stroke-linecap="round" />
+
+              <!-- Warm Ambient Glow Halo -->
+              <circle id="candleHalo" class="candle-halo" cx="222" cy="64" r="34" fill="url(#flameGlowGrad)" />
+
+              <!-- Flickering Flame -->
+              <g id="candleFlame" class="candle-flame-group">
+                <path d="M222 48 C228 57, 230 67, 222 76 C214 67, 216 57, 222 48 Z" fill="#FF9F1C" />
+                <path d="M222 54 C225.5 60, 226.5 67, 222 74 C217.5 67, 218.5 60, 222 54 Z" fill="#FFE66D" />
+                <ellipse cx="222" cy="69" rx="2" ry="3.5" fill="#FFFFFF" />
+              </g>
+
+              <!-- Rising Smoke Curl (Hidden until blown out) -->
+              <path
+                id="candleSmoke"
+                class="candle-smoke"
+                d="M222 76 C218 69, 226 63, 221 56 C217 50, 225 44, 222 37"
+                fill="none"
+                stroke="#B8A9B0"
+                stroke-width="2.2"
+                stroke-linecap="round"
+              />
+            </g>
+
+            <!-- ==========================================
+                 TRANSLUCENT WIND STREAKS (Blowing Effect)
+                 ========================================== -->
+            <g id="windGroup">
+              <path id="wind1" class="wind-stream" d="M116 105 Q150 99 192 86" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" />
+              <path id="wind2" class="wind-stream" d="M120 112 Q156 109 196 98" fill="none" stroke="#FADADD" stroke-width="2.2" stroke-linecap="round" style="animation-delay: 0.08s;" />
+              <path id="wind3" class="wind-stream" d="M114 100 Q146 90 186 76" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" style="animation-delay: 0.14s;" />
+            </g>
+
+            <!-- ==========================================
+                 STYLISH ANIME-AESTHETIC YOUNG WOMAN (PREETHI)
+                 ========================================== -->
+            <g id="littleGirl" class="girl-character">
+              <!-- Ground Shadow under Her -->
+              <ellipse cx="86" cy="222" rx="28" ry="5.5" fill="rgba(185, 95, 120, 0.15)" />
+
+              <!-- Graceful Legs & Cute Pastel Heels/Flats -->
+              <rect x="76" y="194" width="6.5" height="23" rx="3.2" fill="#FCD9CA" />
+              <rect x="89.5" y="194" width="6.5" height="23" rx="3.2" fill="#FCD9CA" />
+              <path d="M73 216 Q79 213 85 217 Q85 221 73 220 Z" fill="#E06D88" />
+              <path d="M87 216 Q93 213 99 217 Q99 221 87 220 Z" fill="#E06D88" />
+
+              <!-- Upper Body Group (Leans gracefully when inhaling & blowing) -->
+              <g class="girl-upper-body">
+                <!-- Long Flowing Dark Wavy Hair (Back Layer) -->
+                <path d="M55 88 C44 108, 45 142, 53 166 C56 174, 64 176, 67 166 C70 155, 102 155, 105 166 C108 176, 116 174, 119 166 C127 142, 128 108, 117 88 C110 64, 62 64, 55 88 Z" fill="url(#hairGrad)" />
+                <!-- Soft Hair Highlight Sheen -->
+                <path d="M62 84 C72 76, 100 76, 110 84" fill="none" stroke="#7A5665" stroke-width="2.2" stroke-linecap="round" opacity="0.55" />
+
+                <!-- Stylish Pastel Pink Off-Shoulder Birthday Dress -->
+                <!-- Fitted Bodice -->
+                <path d="M72 135 L100 135 L97 156 L75 156 Z" fill="url(#dressGrad)" />
+                <!-- Off-Shoulder Ruffle Sleeves -->
+                <path d="M63 137 Q74 144 86 138 Q98 144 109 137 Q107 146 98 145 Q86 148 74 145 Q65 146 63 137 Z" fill="#FFD1DF" stroke="#FFF9F5" stroke-width="1" />
+                <!-- Flowing A-Line Midi Skirt -->
+                <path d="M75 155 L97 155 L112 196 C95 202, 77 202, 60 196 Z" fill="url(#dressGrad)" />
+                <!-- Delicate Ribbon Waist Belt -->
+                <rect x="74.5" y="153" width="23" height="3.5" rx="1.7" fill="#FFF9F5" />
+                <circle cx="88" cy="154.8" r="2.2" fill="#C95B76" />
+                <!-- Skirt Hem Lace -->
+                <path d="M61 194 Q73 199 86 195 Q99 199 111 194" fill="none" stroke="#FFF9F5" stroke-width="2.4" stroke-linecap="round" />
+
+                <!-- Slender Arms -->
+                <g id="girlArms">
+                  <!-- Left Arm gracefully bent -->
+                  <path d="M68 141 Q58 156 67 168" fill="none" stroke="#FCD9CA" stroke-width="5.5" stroke-linecap="round" />
+                  <!-- Right Arm gesturing toward cake -->
+                  <path d="M104 141 Q115 153 118 164" fill="none" stroke="#FCD9CA" stroke-width="5.5" stroke-linecap="round" />
+                </g>
+
+                <!-- Slender Neck & Delicate Gold Necklace -->
+                <rect x="81.5" y="122" width="9" height="14" rx="4" fill="#F8C8B6" />
+                <path d="M79 134 Q86 139 93 134" fill="none" stroke="#E6B86A" stroke-width="1.3" stroke-linecap="round" />
+                <circle cx="86" cy="137" r="1.4" fill="#E6B86A" />
+
+                <!-- Pretty Anime-Style Face Contour -->
+                <path d="M60 95 C60 72, 112 72, 112 95 C112 113, 100 125, 86 125 C72 125, 60 113, 60 95 Z" fill="#FCD9CA" />
+
+                <!-- Front Hair Fringe & Side Locks framing her face -->
+                <path d="M58 98 C57 73, 115 73, 114 98 C109 86, 102 82, 95 90 C90 82, 83 82, 78 90 C71 82, 64 86, 58 98 Z" fill="url(#hairGrad)" />
+                <!-- Soft Side Hair Strands -->
+                <path d="M60 92 C57 108, 59 124, 63 136 C65 123, 64 108, 63 95 Z" fill="url(#hairGrad)" />
+                <path d="M112 92 C115 108, 113 124, 109 136 C107 123, 108 108, 109 95 Z" fill="url(#hairGrad)" />
+
+                <!-- Cute Pearl & Pink Ribbon Hairclip -->
+                <g transform="translate(65, 79) rotate(-18)">
+                  <path d="M0 0 L-7 -4 L-6 4 Z M0 0 L7 -4 L6 4 Z" fill="#FF8FAB" />
+                  <circle cx="0" cy="0" r="2.2" fill="#FFF9F5" />
+                </g>
+
+                <!-- Delicate Eyebrows -->
+                <path d="M70 90 Q75 88 80 90" fill="none" stroke="#4A323B" stroke-width="1.5" stroke-linecap="round" />
+                <path d="M93 90 Q98 88 103 90" fill="none" stroke="#4A323B" stroke-width="1.5" stroke-linecap="round" />
+
+                <!-- Large Sparkling Anime Eyes (Looking toward the candle) -->
+                <g id="girlEyesNormal">
+                  <!-- Left Eye -->
+                  <ellipse cx="75.5" cy="97.5" rx="4.3" ry="5.2" fill="#36202A" />
+                  <ellipse cx="75.5" cy="98.8" rx="3.1" ry="3.2" fill="#6E4456" />
+                  <circle cx="77" cy="95.6" r="1.7" fill="#FFFFFF" />
+                  <circle cx="74.2" cy="99.6" r="0.9" fill="#FFFFFF" />
+                  <!-- Eyelash Accent -->
+                  <path d="M70.5 95.5 Q75.5 91.5 80.2 95.5" fill="none" stroke="#2D1D23" stroke-width="1.8" stroke-linecap="round" />
+
+                  <!-- Right Eye -->
+                  <ellipse cx="98.5" cy="97.5" rx="4.3" ry="5.2" fill="#36202A" />
+                  <ellipse cx="98.5" cy="98.8" rx="3.1" ry="3.2" fill="#6E4456" />
+                  <circle cx="100" cy="95.6" r="1.7" fill="#FFFFFF" />
+                  <circle cx="97.2" cy="99.6" r="0.9" fill="#FFFFFF" />
+                  <!-- Eyelash Accent -->
+                  <path d="M93.8 95.5 Q98.5 91.5 103.5 95.5" fill="none" stroke="#2D1D23" stroke-width="1.8" stroke-linecap="round" />
+                </g>
+
+                <!-- Happy Crescent Eyes (Shown when cheering) -->
+                <g id="girlEyesHappy" opacity="0">
+                  <path d="M70.5 98 Q75.5 92 80.5 98" fill="none" stroke="#36202A" stroke-width="2.4" stroke-linecap="round" />
+                  <path d="M93.5 98 Q98.5 92 103.5 98" fill="none" stroke="#36202A" stroke-width="2.4" stroke-linecap="round" />
+                </g>
+
+                <!-- Soft Rosy Cheeks (Scale up when inhaling/blowing!) -->
+                <ellipse class="girl-cheek-left" cx="70" cy="104.5" rx="4.8" ry="3.2" fill="#FF9EB7" opacity="0.72" />
+                <ellipse class="girl-cheek-right" cx="102" cy="104.5" rx="4.8" ry="3.2" fill="#FF9EB7" opacity="0.72" />
+
+                <!-- Mouth Expressions -->
+                <!-- 1. Sweet Gentle Smile -->
+                <path id="mouthSmile" d="M83 111 Q87.5 115.5 92 111" fill="none" stroke="#C95B76" stroke-width="2.1" stroke-linecap="round" />
+                <!-- 2. Cute Blowing 'O' Mouth -->
+                <circle id="mouthBlow" cx="88.5" cy="112" r="3.1" fill="#E06D88" opacity="0" />
+                <!-- 3. Big Beaming Cheer Smile -->
+                <path id="mouthCheer" d="M81.5 110 Q87.5 119 93.5 110 Z" fill="#E06D88" opacity="0" />
+              </g>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Bottom Prompt & Make a Wish CTA -->
+        <div id="wishActionArea" class="mt-2 transition-all duration-500">
+          <p id="cakePromptText" class="text-sm sm:text-base font-medium text-[#543A47] mb-5">
+            Now close your eyes, make a wish and get ready! 🎂
+          </p>
+
+          <button
+            id="makeWishBtn"
+            type="button"
+            class="btn-glow w-full sm:w-auto min-w-[215px] py-3.5 px-8 rounded-full font-semibold text-base tracking-wide inline-flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <span>Make a wish ✨</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SCREEN 4: FINAL BIRTHDAY WISH SCREEN
+         ========================================== -->
+    <section id="screenFinal" class="screen-section flex-col items-center text-center">
+      <div class="glass-card w-full px-6 py-7 sm:px-8 sm:py-8 relative overflow-hidden">
+        <!-- Mini Celebratory Cake Illustration (Candle Extinguished + Sparkles) -->
+        <div class="fade-up-item w-24 h-20 mx-auto mb-2.5">
+          <svg viewBox="0 0 140 115" class="w-full h-full overflow-visible">
+            <!-- Sparkles around cake -->
+            <g fill="#E6B86A">
+              <path d="M24 34 L26 39 L31 41 L26 43 L24 48 L22 43 L17 41 L22 39 Z" />
+              <path d="M114 28 L116 32 L120 34 L116 36 L114 40 L112 36 L108 34 L112 32 Z" />
+              <circle cx="38" cy="20" r="2.2" fill="#E06D88" />
+              <circle cx="102" cy="18" r="2.2" fill="#E06D88" />
+            </g>
+            <!-- Cake Plate -->
+            <ellipse cx="70" cy="102" rx="48" ry="6" fill="#FFFFFF" stroke="#E8B4C3" stroke-width="1.3" />
+            <!-- Bottom Tier -->
+            <rect x="32" y="72" width="76" height="29" rx="7" fill="#F9B8C9" />
+            <path d="M32 75 C32 70, 108 70, 108 75 L108 82 C102 86, 96 80, 90 84 C84 87, 77 80, 70 84 C63 87, 56 80, 50 84 C44 87, 38 81, 32 83 Z" fill="#FFF9F5" />
+            <!-- Top Tier -->
+            <rect x="44" y="46" width="52" height="26" rx="6" fill="#FFE4EC" />
+            <path d="M44 49 C44 44, 96 44, 96 49 L96 55 C90 59, 84 54, 78 57 C72 60, 66 54, 60 57 C54 60, 49 55, 44 56 Z" fill="#FFFFFF" />
+            <!-- Candle (Wish Made!) -->
+            <rect x="67" y="24" width="6" height="22" rx="2.5" fill="#FFF9F5" stroke="#E06D88" stroke-width="1.2" />
+            <path d="M67.5 30 L72.5 28 M67.5 37 L72.5 35" stroke="#E06D88" stroke-width="1.8" />
+            <line x1="70" y1="24" x2="70" y2="20" stroke="#4A323B" stroke-width="1.6" stroke-linecap="round" />
+            <!-- Gentle Wish Wisp -->
+            <path d="M70 18 C67 13, 73 9, 70 4" fill="none" stroke="#C9A7B4" stroke-width="1.5" stroke-linecap="round" opacity="0.7" />
+          </svg>
+        </div>
+
+        <!-- Final Heading -->
+        <h1 class="fade-up-item font-serif text-2xl sm:text-3xl font-bold text-[#3D2631] leading-tight mb-4">
+          Happy Birthday, Preethi! 🎂❤️
+        </h1>
+
+        <!-- Divider -->
+        <div class="fade-up-item w-14 h-0.5 bg-gradient-to-r from-transparent via-roseAccent/60 to-transparent mx-auto mb-5"></div>
+
+        <!-- Exact Requested Birthday Message -->
+        <div class="fade-up-item space-y-3.5 text-sm sm:text-[15px] leading-relaxed text-[#4F3743] font-normal mb-6 px-1">
+          <p>
+            Hope this year brings you lots of happiness, new experiences, unexpected surprises and countless reasons to smile.
+          </p>
+          <p class="font-medium text-[#3D2631]">
+            Anyway, keep smiling like you always do. It suits you! 😊❤️
+          </p>
+        </div>
+
+        <!-- Curiosity-Inducing Secret Note Pill + Replay Experience Button -->
+        <div class="fade-up-item flex flex-col items-center gap-3">
+          <button
+            id="secretEggBtn"
+            type="button"
+            aria-label="Open secret note"
+            style="z-index: 25; pointer-events: auto;"
+            class="curiosity-pill-btn inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-semibold text-xs sm:text-sm tracking-wide cursor-pointer"
+          >
+            <span class="text-sm">🔒</span>
+            <span>psst... one tiny thing 👀</span>
+          </button>
+
+          <button
+            id="replayBtn"
+            type="button"
+            class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-white/85 hover:bg-white border border-roseAccent/35 text-roseDeep font-semibold text-xs sm:text-sm shadow-sm transition hover:-translate-y-0.5 active:scale-95 cursor-pointer"
+          >
+            <span>Experience it again ↻</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Secret Note Easter Egg Modal -->
+  <div id="secretModal" class="secret-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="secretModalTitle">
+    <div class="secret-modal-card glass-card w-full max-w-xs px-6 py-6 text-center">
+      <div class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-pastelPink/90 border border-white shadow-sm mb-3 text-lg">
+        ✨
+      </div>
+      <h3 id="secretModalTitle" class="font-serif text-lg font-bold text-[#3D2631] mb-2">
+        Psst... Secret Note
+      </h3>
+      <p class="text-sm leading-relaxed text-[#4F3743] mb-5">
+        You found the secret note. Honestly, I just wanted an excuse to make you smile today. Mission accomplished? 👀
+      </p>
+      <button
+        id="closeSecretModalBtn"
+        type="button"
+        class="btn-glow w-full py-2.5 px-6 rounded-full font-semibold text-xs sm:text-sm tracking-wide cursor-pointer"
+      >
+        Close ✨
+      </button>
+    </div>
+  </div>
+
+  <!-- Subtle Personal Footer (Also triggers Secret Note on tap) -->
+  <footer class="relative z-20 w-full py-3.5 text-center" style="pointer-events: auto;">
+    <button
+      id="footerSecretTrigger"
+      type="button"
+      class="text-xs font-medium tracking-wide text-[#7E5D6D]/85 hover:text-roseDeep transition cursor-pointer bg-transparent border-0 px-3 py-1"
+    >
+      Made with a little extra thought. ♡
+    </button>
+  </footer>
+
+  <!-- ============================================================
+       JAVASCRIPT: AUDIO SYNTHESIS, CANVAS PARTICLES & INTERACTION
+       ============================================================ -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* ------------------------------------------------------------
+         1. WEB AUDIO API SOUND ENGINE (Zero external audio URLs)
+         ------------------------------------------------------------ */
+      class BirthdayAudioEngine {
+        constructor() {
+          this.ctx = null;
+          this.isMuted = true;
+          this.isPlayingMelody = false;
+          this.melodyTimer = null;
+          this.noteIndex = 0;
+
+          // Gentle music-box notes for "Happy Birthday" in F Major (Hz)
+          this.melody = [
+            { f: 349.23, d: 0.35 }, { f: 349.23, d: 0.25 }, { f: 392.00, d: 0.6 },
+            { f: 349.23, d: 0.6 },  { f: 466.16, d: 0.6 },  { f: 440.00, d: 1.1 },
+            { f: 349.23, d: 0.35 }, { f: 349.23, d: 0.25 }, { f: 392.00, d: 0.6 },
+            { f: 349.23, d: 0.6 },  { f: 523.25, d: 0.6 },  { f: 466.16, d: 1.1 },
+            { f: 349.23, d: 0.35 }, { f: 349.23, d: 0.25 }, { f: 698.46, d: 0.6 },
+            { f: 587.33, d: 0.6 },  { f: 466.16, d: 0.6 },  { f: 440.00, d: 0.6 },
+            { f: 392.00, d: 1.0 },  { f: 622.25, d: 0.35 }, { f: 622.25, d: 0.25 },
+            { f: 587.33, d: 0.6 },  { f: 466.16, d: 0.6 },  { f: 523.25, d: 0.6 },
+            { f: 466.16, d: 1.3 }
+          ];
+        }
+
+        ensureContext() {
+          if (!this.ctx) {
+            const AudioCtx = window.AudioContext || window.webkitAudioContext;
+            if (AudioCtx) {
+              this.ctx = new AudioCtx();
+            }
+          }
+          if (this.ctx && this.ctx.state === 'suspended') {
+            this.ctx.resume();
+          }
+        }
+
+        toggleMute() {
+          this.ensureContext();
+          this.isMuted = !this.isMuted;
+          if (!this.isMuted) {
+            this.startMelody();
+          } else {
+            this.stopMelody();
+          }
+          return !this.isMuted;
+        }
+
+        enableOnFirstInteraction() {
+          // Only initializes context; keeps muted unless user explicitly unmuted or clicks toggle
+          this.ensureContext();
+        }
+
+        playTone(freq, duration = 0.4, type = 'sine', volume = 0.045) {
+          if (this.isMuted || !this.ctx) return;
+          try {
+            const now = this.ctx.currentTime;
+            const osc = this.ctx.createOscillator();
+            const gain = this.ctx.createGain();
+
+            osc.type = type;
+            osc.frequency.setValueAtTime(freq, now);
+
+            gain.gain.setValueAtTime(0.0001, now);
+            gain.gain.exponentialRampToValueAtTime(volume, now + 0.03);
+            gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+            osc.connect(gain);
+            gain.connect(this.ctx.destination);
+
+            osc.start(now);
+            osc.stop(now + duration + 0.05);
+          } catch (e) {
+            // Ignore audio errors on restricted devices
+          }
+        }
+
+        startMelody() {
+          if (this.isMuted || this.isPlayingMelody) return;
+          this.ensureContext();
+          this.isPlayingMelody = true;
+
+          const step = () => {
+            if (!this.isPlayingMelody || this.isMuted) return;
+            const note = this.melody[this.noteIndex % this.melody.length];
+            this.playTone(note.f, note.d * 1.15, 'sine', 0.035);
+            // Subtle music-box harmonic overtone
+            this.playTone(note.f * 2, note.d * 0.7, 'triangle', 0.01);
+            this.noteIndex++;
+            this.melodyTimer = setTimeout(step, note.d * 780);
+          };
+          step();
+        }
+
+        stopMelody() {
+          this.isPlayingMelody = false;
+          if (this.melodyTimer) {
+            clearTimeout(this.melodyTimer);
+            this.melodyTimer = null;
+          }
+        }
+
+        playPop() {
+          this.playTone(587.33, 0.16, 'sine', 0.04);
+        }
+
+        playBlowWind() {
+          if (this.isMuted || !this.ctx) return;
+          try {
+            const now = this.ctx.currentTime;
+            const bufferSize = this.ctx.sampleRate * 0.85;
+            const buffer = this.ctx.createBuffer(1, bufferSize, this.ctx.sampleRate);
+            const data = buffer.getChannelData(0);
+            for (let i = 0; i < bufferSize; i++) {
+              data[i] = Math.random() * 2 - 1;
+            }
+
+            const noise = this.ctx.createBufferSource();
+            noise.buffer = buffer;
+
+            const filter = this.ctx.createBiquadFilter();
+            filter.type = 'bandpass';
+            filter.frequency.setValueAtTime(320, now);
+            filter.frequency.exponentialRampToValueAtTime(620, now + 0.4);
+            filter.Q.value = 1.4;
+
+            const gain = this.ctx.createGain();
+            gain.gain.setValueAtTime(0.001, now);
+            gain.gain.linearRampToValueAtTime(0.075, now + 0.25);
+            gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.85);
+
+            noise.connect(filter);
+            filter.connect(gain);
+            gain.connect(this.ctx.destination);
+
+            noise.start(now);
+            noise.stop(now + 0.86);
+          } catch (e) {}
+        }
+
+        playCelebrationChime() {
+          if (this.isMuted || !this.ctx) return;
+          const chord = [523.25, 659.25, 783.99, 1046.50, 1318.51];
+          chord.forEach((freq, idx) => {
+            setTimeout(() => {
+              this.playTone(freq, 0.9, 'sine', 0.045);
+            }, idx * 90);
+          });
+        }
+      }
+
+      const audio = new BirthdayAudioEngine();
+
+      /* ------------------------------------------------------------
+         2. CANVAS PARTICLE SYSTEM (Petals, Sparkles & Confetti)
+         ------------------------------------------------------------ */
+      const canvas = document.getElementById('particleCanvas');
+      const ctx = canvas.getContext('2d');
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      let width = 0;
+      let height = 0;
+      let petals = [];
+      let sparkles = [];
+      let confetti = [];
+
+      const petalColors = ['#FFC2D4', '#FFB3C6', '#FADADD', '#F7A8B8', '#FFE5EC'];
+      const confettiColors = ['#E06D88', '#FFB703', '#CDB4DB', '#FF8FAB', '#BDE0FE', '#FFC8DD'];
+
+      function resizeCanvas() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = width * dpr;
+        canvas.height = height * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      function createPetal(randomY = true) {
+        return {
+          x: Math.random() * width,
+          y: randomY ? Math.random() * height : -20,
+          size: 6 + Math.random() * 6,
+          speedY: 0.45 + Math.random() * 0.7,
+          speedX: -0.3 + Math.random() * 0.6,
+          swayAmp: 0.4 + Math.random() * 0.8,
+          swayFreq: 0.01 + Math.random() * 0.015,
+          phase: Math.random() * Math.PI * 2,
+          angle: Math.random() * Math.PI * 2,
+          spin: -0.015 + Math.random() * 0.03,
+          color: petalColors[Math.floor(Math.random() * petalColors.length)],
+          opacity: 0.55 + Math.random() * 0.35
+        };
+      }
+
+      function createSparkle() {
+        return {
+          x: Math.random() * width,
+          y: Math.random() * height,
+          radius: 1 + Math.random() * 2,
+          phase: Math.random() * Math.PI * 2,
+          speed: 0.02 + Math.random() * 0.03,
+          color: Math.random() > 0.4 ? '#FFFFFF' : '#FFE082'
+        };
+      }
+
+      function initAmbientParticles() {
+        resizeCanvas();
+        const petalCount = prefersReducedMotion ? 6 : Math.min(22, Math.floor(width / 22));
+        const sparkleCount = prefersReducedMotion ? 8 : Math.min(26, Math.floor(width / 18));
+
+        petals = Array.from({ length: petalCount }, () => createPetal(true));
+        sparkles = Array.from({ length: sparkleCount }, () => createSparkle());
+      }
+
+      function triggerCelebrationBurst() {
+        if (prefersReducedMotion) return;
+        const burstCount = 75;
+        for (let i = 0; i < burstCount; i++) {
+          const angle = -Math.PI / 2 + (Math.random() - 0.5) * 1.9;
+          const speed = 3.5 + Math.random() * 6.5;
+          confetti.push({
+            x: width * 0.5 + (Math.random() - 0.5) * 90,
+            y: height * 0.44,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed - 1.5,
+            w: 6 + Math.random() * 5,
+            h: 4 + Math.random() * 4,
+            color: confettiColors[Math.floor(Math.random() * confettiColors.length)],
+            rotation: Math.random() * Math.PI * 2,
+            rotSpeed: -0.12 + Math.random() * 0.24,
+            gravity: 0.11 + Math.random() * 0.05,
+            drag: 0.985,
+            opacity: 1
+          });
+        }
+        // Also add extra floating petals
+        for (let i = 0; i < 12; i++) {
+          petals.push(createPetal(false));
+        }
+      }
+
+      function animateParticles() {
+        ctx.clearRect(0, 0, width, height);
+
+        // 1. Twinkling Sparkles
+        for (let i = 0; i < sparkles.length; i++) {
+          const s = sparkles[i];
+          s.phase += s.speed;
+          const alpha = 0.2 + Math.abs(Math.sin(s.phase)) * 0.75;
+
+          ctx.save();
+          ctx.globalAlpha = alpha;
+          ctx.fillStyle = s.color;
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.radius, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+        }
+
+        // 2. Floating Flower Petals
+        for (let i = 0; i < petals.length; i++) {
+          const p = petals[i];
+          if (!prefersReducedMotion) {
+            p.y += p.speedY;
+            p.phase += p.swayFreq;
+            p.x += p.speedX + Math.sin(p.phase) * p.swayAmp;
+            p.angle += p.spin;
+          }
+
+          if (p.y > height + 20) {
+            if (petals.length > 24) {
+              petals.splice(i, 1);
+              i--;
+              continue;
+            }
+            Object.assign(p, createPetal(false));
+          }
+
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate(p.angle);
+          ctx.globalAlpha = p.opacity;
+          ctx.fillStyle = p.color;
+          ctx.beginPath();
+          ctx.moveTo(0, -p.size);
+          ctx.bezierCurveTo(p.size * 0.85, -p.size * 0.4, p.size * 0.75, p.size * 0.7, 0, p.size);
+          ctx.bezierCurveTo(-p.size * 0.75, p.size * 0.7, -p.size * 0.85, -p.size * 0.4, 0, -p.size);
+          ctx.fill();
+          ctx.restore();
+        }
+
+        // 3. Celebration Confetti
+        for (let i = confetti.length - 1; i >= 0; i--) {
+          const c = confetti[i];
+          c.vx *= c.drag;
+          c.vy = c.vy * c.drag + c.gravity;
+          c.x += c.vx;
+          c.y += c.vy;
+          c.rotation += c.rotSpeed;
+
+          if (c.y > height - 40) {
+            c.opacity -= 0.025;
+          }
+
+          if (c.opacity <= 0 || c.y > height + 30) {
+            confetti.splice(i, 1);
+            continue;
+          }
+
+          ctx.save();
+          ctx.translate(c.x, c.y);
+          ctx.rotate(c.rotation);
+          ctx.globalAlpha = Math.max(0, c.opacity);
+          ctx.fillStyle = c.color;
+          ctx.fillRect(-c.w / 2, -c.h / 2, c.w, c.h);
+          ctx.restore();
+        }
+
+        requestAnimationFrame(animateParticles);
+      }
+
+      window.addEventListener('resize', resizeCanvas);
+      initAmbientParticles();
+      animateParticles();
+
+      /* ------------------------------------------------------------
+         3. QUIZ DATA & SCREEN STATE MANAGEMENT
+         ------------------------------------------------------------ */
+      const quizData = [
+        {
+          question: "If you get a completely free day, how would you spend it?",
+          options: [
+            "Going somewhere fun.",
+            "Staying home and relaxing.",
+            "Exploring something new."
+          ]
+        },
+        {
+          question: "What's your favourite kind of surprise?",
+          options: [
+            "Something unexpected.",
+            "Something thoughtful.",
+            "Something that makes me laugh."
+          ]
+        },
+        {
+          question: "What makes a birthday memorable?",
+          options: [
+            "Spending time with favourite people.",
+            "Little unexpected moments.",
+            "Lots of laughter and happiness."
+          ]
+        }
+      ];
+
+      const reactions = [
+        "Haha, interesting choice! 😂",
+        "Okay, that's something to remember!",
+        "Good to know! 😉",
+        "That's a nice choice! 😊"
+      ];
+
+      let currentQuestionIndex = 0;
+      let selectedAnswers = [];
+      let isAnswering = false;
+      let isBlowSequenceRunning = false;
+      let sequenceTimers = [];
+
+      // DOM Elements
+      const screens = {
+        opening: document.getElementById('screenOpening'),
+        quiz: document.getElementById('screenQuiz'),
+        cake: document.getElementById('screenCake'),
+        final: document.getElementById('screenFinal')
+      };
+
+      const audioToggleBtn = document.getElementById('audioToggleBtn');
+      const audioIcon = document.getElementById('audioIcon');
+      const audioLabel = document.getElementById('audioLabel');
+
+      const startBtn = document.getElementById('startBtn');
+      const progressText = document.getElementById('progressText');
+      const progressBar = document.getElementById('progressBar');
+      const questionContainer = document.getElementById('questionContainer');
+      const questionTitle = document.getElementById('questionTitle');
+      const optionsList = document.getElementById('optionsList');
+      const reactionPill = document.getElementById('reactionPill');
+      const reactionText = document.getElementById('reactionText');
+
+      const makeWishBtn = document.getElementById('makeWishBtn');
+      const wishActionArea = document.getElementById('wishActionArea');
+      const cakeIntroText = document.getElementById('cakeIntroText');
+      const magicalFlash = document.getElementById('magicalFlash');
+      const replayBtn = document.getElementById('replayBtn');
+
+      // Secret Easter Egg Modal Elements
+      const secretEggBtn = document.getElementById('secretEggBtn');
+      const footerSecretTrigger = document.getElementById('footerSecretTrigger');
+      const secretModal = document.getElementById('secretModal');
+      const closeSecretModalBtn = document.getElementById('closeSecretModalBtn');
+
+      // Cake & Character SVG Elements
+      const littleGirl = document.getElementById('littleGirl');
+      const candleFlame = document.getElementById('candleFlame');
+      const candleHalo = document.getElementById('candleHalo');
+      const candleSmoke = document.getElementById('candleSmoke');
+      const windStreams = [
+        document.getElementById('wind1'),
+        document.getElementById('wind2'),
+        document.getElementById('wind3')
+      ];
+      const mouthSmile = document.getElementById('mouthSmile');
+      const mouthBlow = document.getElementById('mouthBlow');
+      const mouthCheer = document.getElementById('mouthCheer');
+      const girlEyesNormal = document.getElementById('girlEyesNormal');
+      const girlEyesHappy = document.getElementById('girlEyesHappy');
+
+      // Audio Toggle Listener
+      audioToggleBtn.addEventListener('click', () => {
+        const isSoundOn = audio.toggleMute();
+        audioIcon.textContent = isSoundOn ? '🔊' : '🔇';
+        audioLabel.textContent = isSoundOn ? 'Sound On' : 'Sound Off';
+        if (isSoundOn) {
+          audio.playPop();
+        }
+      });
+
+      // Smooth Screen Switcher (Immediate state toggle prevents invisible overlay click blocking)
+      let screenTransitionTimer = null;
+      function switchScreen(targetKey) {
+        if (screenTransitionTimer) {
+          clearTimeout(screenTransitionTimer);
+          screenTransitionTimer = null;
+        }
+
+        Object.keys(screens).forEach((key) => {
+          const el = screens[key];
+          if (key !== targetKey) {
+            el.classList.remove('visible', 'active');
+          }
+        });
+
+        const nextEl = screens[targetKey];
+        nextEl.classList.add('active');
+        void nextEl.offsetWidth;
+        screenTransitionTimer = setTimeout(() => {
+          nextEl.classList.add('visible');
+        }, 25);
+      }
+
+      // Render Quiz Question
+      function renderQuestion(index) {
+        const item = quizData[index];
+        const stepNumber = index + 1;
+
+        progressText.textContent = `${stepNumber} of ${quizData.length}`;
+        progressBar.style.width = `${(stepNumber / quizData.length) * 100}%`;
+
+        questionContainer.style.opacity = '0';
+        questionContainer.style.transform = 'translateX(12px)';
+        reactionPill.classList.remove('show');
+
+        setTimeout(() => {
+          questionTitle.textContent = item.question;
+          optionsList.innerHTML = '';
+
+          item.options.forEach((optText, optIdx) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'option-btn w-full text-left px-4 py-3.5 sm:px-5 sm:py-4 flex items-center gap-3.5 text-sm sm:text-[15px] font-medium text-[#462F3B] cursor-pointer';
+
+            const badge = document.createElement('span');
+            badge.className = 'w-7 h-7 rounded-full bg-pastelPink/90 text-roseDeep font-bold text-xs flex items-center justify-center shrink-0 pointer-events-none';
+            badge.textContent = optIdx + 1;
+
+            const label = document.createElement('span');
+            label.className = 'pointer-events-none';
+            label.textContent = optText;
+
+            btn.appendChild(badge);
+            btn.appendChild(label);
+
+            btn.addEventListener('click', () => handleOptionSelect(btn, index, optIdx));
+            optionsList.appendChild(btn);
+          });
+
+          questionContainer.style.opacity = '1';
+          questionContainer.style.transform = 'translateX(0)';
+          isAnswering = false;
+        }, 220);
+      }
+
+      // Handle Quiz Selection
+      function handleOptionSelect(selectedBtn, qIndex, optIndex) {
+        if (isAnswering) return;
+        isAnswering = true;
+        audio.playPop();
+
+        // Store her chosen answer for the Birthday Vibe Receipt
+        selectedAnswers[qIndex] = quizData[qIndex].options[optIndex];
+
+        // Highlight chosen button
+        const allButtons = optionsList.querySelectorAll('.option-btn');
+        allButtons.forEach((b) => {
+          b.disabled = true;
+          b.classList.remove('selected');
+        });
+        selectedBtn.classList.add('selected');
+
+        // Pick playful reaction
+        const reactionIdx = (qIndex + optIndex) % reactions.length;
+        reactionText.textContent = reactions[reactionIdx];
+        reactionPill.classList.add('show');
+
+        setTimeout(() => {
+          if (currentQuestionIndex < quizData.length - 1) {
+            currentQuestionIndex++;
+            renderQuestion(currentQuestionIndex);
+          } else {
+            switchScreen('cake');
+          }
+        }, 1350);
+      }
+
+      // Start Quiz from Opening Screen
+      startBtn.addEventListener('click', () => {
+        audio.enableOnFirstInteraction();
+        audio.playPop();
+        currentQuestionIndex = 0;
+        selectedAnswers = [];
+        renderQuestion(0);
+        switchScreen('quiz');
+      });
+
+      /* ------------------------------------------------------------
+         4. CHOREOGRAPHED CANDLE-BLOWING SEQUENCE
+         ------------------------------------------------------------ */
+      function clearSequenceTimers() {
+        sequenceTimers.forEach((id) => clearTimeout(id));
+        sequenceTimers = [];
+      }
+
+      function scheduleStep(fn, delayMs) {
+        const id = setTimeout(fn, delayMs);
+        sequenceTimers.push(id);
+      }
+
+      makeWishBtn.addEventListener('click', () => {
+        if (isBlowSequenceRunning) return;
+        isBlowSequenceRunning = true;
+        audio.playPop();
+
+        // Hide prompt & button smoothly so focus is on the animation
+        wishActionArea.style.opacity = '0';
+        wishActionArea.style.pointerEvents = 'none';
+        cakeIntroText.style.opacity = '0.35';
+
+        // STEP 1: Character walks gracefully beside the birthday cake + POV caption appears
+        scheduleStep(() => {
+          littleGirl.classList.add('arrived', 'walking');
+          if (povCaption) povCaption.classList.add('show');
+        }, 150);
+
+        // STEP 1: Character walks gracefully beside the birthday cake
+        scheduleStep(() => {
+          littleGirl.classList.add('arrived', 'walking');
+        }, 150);
+
+        // STEP 2: She arrives, stops walking, and looks at the candle
+        scheduleStep(() => {
+          littleGirl.classList.remove('walking');
+        }, 1150);
+
+        // STEP 3 & 4: She leans slightly, takes a breath, and her cheeks puff out
+        scheduleStep(() => {
+          littleGirl.classList.add('inhaling');
+        }, 1950);
+
+        // STEP 5 & 6: She leans forward & blows gentle air streaks toward the candle
+        scheduleStep(() => {
+          littleGirl.classList.remove('inhaling');
+          littleGirl.classList.add('blowing');
+
+          mouthSmile.setAttribute('opacity', '0');
+          mouthBlow.setAttribute('opacity', '1');
+
+          windStreams.forEach((w) => {
+            w.classList.remove('active');
+            void w.offsetWidth;
+            w.classList.add('active');
+          });
+
+          audio.playBlowWind();
+        }, 2800);
+
+        // STEP 7: Candle flame bends sharply, flickers out, and rising smoke appears
+        scheduleStep(() => {
+          candleFlame.classList.add('blowing');
+        }, 3150);
+
+        scheduleStep(() => {
+          candleFlame.classList.remove('blowing');
+          candleFlame.classList.add('extinguished');
+          candleHalo.classList.add('extinguished');
+          candleSmoke.classList.add('rising');
+        }, 3550);
+
+        // STEP 8, 9 & 10: Room glows with sparkles, confetti bursts, she beams happily
+        scheduleStep(() => {
+          littleGirl.classList.remove('blowing');
+          littleGirl.classList.add('cheering');
+
+          mouthBlow.setAttribute('opacity', '0');
+          mouthCheer.setAttribute('opacity', '1');
+          girlEyesNormal.setAttribute('opacity', '0');
+          girlEyesHappy.setAttribute('opacity', '1');
+
+          magicalFlash.classList.add('active');
+          triggerCelebrationBurst();
+          audio.playCelebrationChime();
+        }, 3850);
+
+        // STEP 11: Smooth transition into the final birthday wish screen
+        scheduleStep(() => {
+          switchScreen('final');
+          revealFinalMessageStaggered();
+        }, 5750);
+      });
+
+      function revealFinalMessageStaggered() {
+        const items = screens.final.querySelectorAll('.fade-up-item');
+        items.forEach((el, idx) => {
+          el.classList.remove('revealed');
+          setTimeout(() => {
+            el.classList.add('revealed');
+          }, 320 + idx * 240);
+        });
+      }
+
+      /* ------------------------------------------------------------
+         5. SECRET NOTE EASTER EGG MODAL HANDLERS
+         ------------------------------------------------------------ */
+      function openSecretModal() {
+        if (!secretModal) return;
+        audio.enableOnFirstInteraction();
+        audio.playPop();
+        secretModal.classList.add('open');
+        void secretModal.offsetWidth;
+        secretModal.classList.add('visible');
+      }
+
+      function closeSecretModal() {
+        if (!secretModal) return;
+        audio.playPop();
+        secretModal.classList.remove('visible');
+        setTimeout(() => {
+          secretModal.classList.remove('open');
+        }, 300);
+      }
+
+      if (secretEggBtn) {
+        secretEggBtn.addEventListener('click', openSecretModal);
+      }
+
+      if (footerSecretTrigger) {
+        footerSecretTrigger.addEventListener('click', openSecretModal);
+      }
+
+      if (closeSecretModalBtn) {
+        closeSecretModalBtn.addEventListener('click', closeSecretModal);
+      }
+
+      if (secretModal) {
+        secretModal.addEventListener('click', (e) => {
+          if (e.target === secretModal) {
+            closeSecretModal();
+          }
+        });
+      }
+
+      /* ------------------------------------------------------------
+         6. RESET & REPLAY FULL EXPERIENCE
+         ------------------------------------------------------------ */
+      function resetExperience() {
+        clearSequenceTimers();
+        isAnswering = false;
+        isBlowSequenceRunning = false;
+        currentQuestionIndex = 0;
+        selectedAnswers = [];
+
+        // Reset Cake & Girl States
+        wishActionArea.style.opacity = '1';
+        wishActionArea.style.pointerEvents = 'auto';
+        cakeIntroText.style.opacity = '1';
+
+        littleGirl.classList.remove('arrived', 'walking', 'inhaling', 'blowing', 'cheering');
+        candleFlame.classList.remove('blowing', 'extinguished');
+        candleHalo.classList.remove('extinguished');
+        candleSmoke.classList.remove('rising');
+
+        windStreams.forEach((w) => w.classList.remove('active'));
+
+        mouthSmile.setAttribute('opacity', '1');
+        mouthBlow.setAttribute('opacity', '0');
+        mouthCheer.setAttribute('opacity', '0');
+        girlEyesNormal.setAttribute('opacity', '1');
+        girlEyesHappy.setAttribute('opacity', '0');
+
+        magicalFlash.classList.remove('active');
+
+        const finalItems = screens.final.querySelectorAll('.fade-up-item');
+        finalItems.forEach((el) => el.classList.remove('revealed'));
+
+        switchScreen('opening');
+      }
+
+      replayBtn.addEventListener('click', () => {
+        audio.playPop();
+        resetExperience();
+      });
+    })();
+  </script>
+</body>
+</html>
